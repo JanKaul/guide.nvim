@@ -33,7 +33,7 @@ The short title of a Stop shown in the editor; the full explanation lives in the
 _Avoid_: note, comment, annotation
 
 **Narration**:
-The agent's explanation of a Stop: what changes, why it is built that way, and what depends on it.
+The agent's explanation of a Stop: what changes and why it is built that way.
 _Avoid_: description, note
 
 **Sketch**:

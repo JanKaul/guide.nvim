@@ -45,10 +45,9 @@ Output is one JSON line. On `"ok":false` the `error` names the candidates: fix t
 4. **Load it.** Call `itinerary`; repeat until `ok`.
    - **One Stop:** go straight to step 5.
    - **Several:** list them in chat (number, label, `file:line`) and wait for the developer to reorder, drop or add. Reload after changes.
-5. **Tour.** For each Stop, call `show`, then write its Narration, then wait for the developer. Narration, 5–10 lines, always these three parts:
+5. **Tour.** For each Stop, call `show`, then write its Narration, then wait for the developer. Narration, 5–10 lines, always these two parts:
    - **What**: what this code does, or what changed here.
    - **Why**: why it is built this way, including the alternative it beats.
-   - **Dependents**: what relies on this code (callers, implementations, tests), each as a possible Detour.
 6. **Respond** to each reply, then wait again:
    - "next" / "back" / a number: `show` that Stop.
    - A question: answer it; show another place with a **Detour** when that helps, then re-`show` the current Stop.

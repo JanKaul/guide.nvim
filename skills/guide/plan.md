@@ -16,7 +16,6 @@ A Tour of a Plan, taken before the developer approves it, against the code as it
 - **Narration** parts for a Plan:
   - **Change**: what the Plan changes here.
   - **Reason**: why it is built this way, including the alternative it beats.
-  - **Dependents**: what relies on this code, each as a possible Detour.
 - A change the developer asks for is an **Amendment**: record it and keep touring. When it invalidates a later Stop, say which one now.
 
 ## 7. Finish
