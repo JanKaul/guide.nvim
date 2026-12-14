@@ -30,6 +30,12 @@ ln -s ~/.local/share/nvim/lazy/guide.nvim/skills/guide ~/.claude/skills/guide
 "permissions": { "allow": ["Bash(nvim-guide:*)"] }
 ```
 
+pi and other agents that read the shared Agent Skills directory: link it there and start a Tour with `/skill:guide`.
+
+```bash
+ln -s ~/.local/share/nvim/lazy/guide.nvim/skills/guide ~/.agents/skills/guide
+```
+
 The plugin puts its `bin/` on Neovim's `PATH`, so Claude finds `nvim-guide` when it runs in a Neovim terminal.
 
 ## Use
